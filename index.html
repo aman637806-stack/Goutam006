@@ -13,7 +13,7 @@
   }
 
   body {
-    background: radial-gradient(circle at top right, #0b4628 0%, #052213 45%, #021109 100%);
+    background: radial-gradient(circle at top right, #0e5230 0%, #062816 45%, #02120a 100%);
     min-height: 100vh;
     display: flex;
     align-items: center;
@@ -30,8 +30,8 @@
     position: absolute;
     inset: 0;
     background: 
-      linear-gradient(135deg, transparent 48%, rgba(25, 168, 95, 0.12) 49%, transparent 50%),
-      linear-gradient(45deg, transparent 65%, rgba(25, 168, 95, 0.08) 66%, transparent 67%);
+      linear-gradient(135deg, transparent 48%, rgba(37, 211, 102, 0.12) 49%, transparent 50%),
+      linear-gradient(45deg, transparent 65%, rgba(37, 211, 102, 0.08) 66%, transparent 67%);
     pointer-events: none;
   }
 
@@ -39,24 +39,24 @@
     position: relative;
     width: 100%;
     max-width: 390px;
-    background: rgba(10, 46, 27, 0.72);
-    border: 1.5px solid rgba(56, 178, 112, 0.32);
+    background: rgba(13, 52, 32, 0.78);
+    border: 1.5px solid rgba(56, 178, 112, 0.35);
     border-radius: 28px;
     padding: 36px 24px 28px;
     text-align: center;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
-    backdrop-filter: blur(8px);
+    box-shadow: 0 24px 55px rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(10px);
   }
 
   /* Profile Image Ring */
   .avatar-wrap {
-    width: 126px;
-    height: 126px;
+    width: 132px;
+    height: 132px;
     margin: 0 auto 22px;
     border-radius: 50%;
     padding: 4px;
     background: linear-gradient(135deg, #25d366, #128c7e, #a3e635);
-    box-shadow: 0 0 24px rgba(37, 211, 102, 0.45);
+    box-shadow: 0 0 28px rgba(37, 211, 102, 0.45);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -66,6 +66,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+    object-position: top center; /* चेहरे को सही से दिखाने के लिए */
     border-radius: 50%;
     background-color: #062b18;
     display: block;
@@ -77,12 +78,12 @@
     align-items: center;
     gap: 8px;
     background: rgba(16, 74, 44, 0.9);
-    border: 1px solid rgba(46, 204, 113, 0.35);
+    border: 1px solid rgba(46, 204, 113, 0.4);
     color: #34e781;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
-    padding: 7px 18px;
+    padding: 6px 18px;
     border-radius: 50px;
     margin-bottom: 18px;
     text-transform: uppercase;
@@ -105,19 +106,27 @@
 
   /* Channel Name */
   h1 {
-    font-size: 25px;
+    font-size: 26px;
     font-weight: 800;
     letter-spacing: 0.5px;
     color: #ffffff;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
     text-transform: uppercase;
   }
 
-  .subtitle {
-    font-size: 16px;
-    color: #b7d7c5;
+  /* VIP Badge Pill (Updated to match new design) */
+  .vip-badge {
+    display: inline-block;
+    background: rgba(212, 175, 55, 0.16);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    color: #e5c158;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    padding: 5px 20px;
+    border-radius: 50px;
     margin-bottom: 24px;
-    font-weight: 500;
+    text-transform: uppercase;
   }
 
   /* CTA Button */
@@ -128,16 +137,16 @@
     gap: 10px;
     width: 100%;
     padding: 16px 20px;
-    background: linear-gradient(180deg, #19a35b 0%, #107e44 100%);
+    background: linear-gradient(180deg, #25d366 0%, #128c4e 100%);
     color: #ffffff;
     text-decoration: none;
     font-size: 16px;
     font-weight: 700;
     letter-spacing: 0.8px;
     border-radius: 50px;
-    box-shadow: 0 8px 20px rgba(16, 126, 68, 0.45);
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.4);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
   }
 
   .cta-btn:active {
@@ -153,7 +162,7 @@
   /* Trust Badges */
   .badges {
     font-size: 12.5px;
-    color: #9ec3af;
+    color: #a9ceba;
     line-height: 1.6;
     margin-bottom: 22px;
     font-weight: 500;
@@ -167,22 +176,22 @@
   /* Divider & Footer */
   .divider {
     height: 1px;
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.14);
     margin-bottom: 18px;
   }
 
   .footer-brand {
-    font-size: 12px;
+    font-size: 12.5px;
     font-weight: 700;
     letter-spacing: 0.8px;
-    color: #d4af37;
+    color: #e5c158;
     margin-bottom: 6px;
     text-transform: uppercase;
   }
 
   .copyright {
     font-size: 11px;
-    color: #7ea38f;
+    color: #82a894;
   }
 </style>
 </head>
@@ -190,7 +199,8 @@
 
   <div class="card">
     <div class="avatar-wrap">
-      <img src="https://i.ibb.co/qLLxdCmp/images-2.jpg" alt="GOUTAM JHA">
+      <!-- अपनी नई फोटो का लिंक या फाइल नाम यहाँ डालें -->
+      <img src="7418.jpg" alt="GOUTAM JHA">
     </div>
 
     <div class="status-pill">
@@ -199,7 +209,7 @@
     </div>
 
     <h1>GOUTAM JHA ™️</h1>
-    <div class="subtitle">vip</div>
+    <div class="vip-badge">VIP</div>
 
     <a href="https://t.me/+XlWfMZWhEtZlYmVl" class="cta-btn" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24">
@@ -209,8 +219,7 @@
     </a>
 
     <div class="badges">
-      100% Free <span>•</span> Instant Access <span>•</span><br>
-      Verified Channel
+      100% Free <span>•</span> Instant Access <span>•</span> Verified Channel
     </div>
 
     <div class="divider"></div>
